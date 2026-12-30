@@ -3,7 +3,7 @@ title: "Prix d'une location de clôture de chantier au Québec (2026)"
 h1: "Combien coûte la location d'une clôture de chantier au Québec ?"
 description: "Tarifs réels, mode de facturation et frais cachés de la location de clôture de chantier au Québec : au pied linéaire, à la journée, livraison, installation et retrait."
 priority: high
-updated: "2026-07-03"
+updated: "2026-12-29"
 ---
 
 La location de clôture de chantier au Québec se facture presque toujours **au pied linéaire, par mois**. Pour un chantier de construction, la location est renouvelée mensuellement jusqu'à la fin du projet.
@@ -26,6 +26,12 @@ Le prix affiché « au pied » ne couvre que la clôture. Le coût total d'un pr
 ## Ce qui fait varier le prix
 
 Le tarif dépend surtout de la **localisation** du chantier, de sa **taille**, de la **durée** de location et parfois de la **saison**. Un habillage (toile brise-vent, panneaux opaques) ou des exigences municipales particulières s'ajoutent au coût de base.
+
+## Ajoutez la clôture à votre soumission
+
+Vous êtes entrepreneur? Mettez la clôture sur sa propre ligne : location, livraison, installation et retrait. Pour 200 pieds pendant 3 mois, la location seule coûte environ **180 $ à 480 $**. Précisez le nombre de mois inclus et le prix de chaque mois de plus.
+
+Vous pouvez partir de ce [modèle de soumission de construction](https://trykozi.ca/outils/soumission-gratuite) gratuit, en Word. Kozi et ce site ont le même propriétaire.
 
 ## Estimez votre projet
 
