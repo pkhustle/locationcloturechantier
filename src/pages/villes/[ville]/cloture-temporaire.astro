@@ -21,11 +21,11 @@ const cityProviders = allProviders.filter(
   (p) => city.providers.includes(p.data.id) && p.data.fence_types.includes('cloture-temporaire'),
 );
 
-const path = `/villes/${city.slug}/cloture-temporaire`;
+const path = `/villes/${city.slug}/cloture-temporaire/`;
 const jsonLd = [
   breadcrumbSchema([
     { name: 'Accueil', path: '/' },
-    { name: city.name, path: `/villes/${city.slug}` },
+    { name: city.name, path: `/villes/${city.slug}/` },
     { name: 'Clôture temporaire', path },
   ]),
   serviceSchema({
@@ -44,7 +44,7 @@ const jsonLd = [
 >
   <main class="container">
     <nav class="breadcrumbs">
-      <a href="/">Accueil</a> / <a href={`/villes/${city.slug}`}>{city.name}</a> / <span>Clôture temporaire</span>
+      <a href="/">Accueil</a> / <a href={`/villes/${city.slug}/`}>{city.name}</a> / <span>Clôture temporaire</span>
     </nav>
 
     <p class="eyebrow">{city.name} · {type.data.price_range}</p>
@@ -62,7 +62,7 @@ const jsonLd = [
         </dl>
       </div>
       <p>
-        Règles de permis et hauteur minimale : voir la <a href={`/villes/${city.slug}`}>fiche complète de {city.name}</a>.
+        Règles de permis et hauteur minimale : voir la <a href={`/villes/${city.slug}/`}>fiche complète de {city.name}</a>.
       </p>
     </section>
 

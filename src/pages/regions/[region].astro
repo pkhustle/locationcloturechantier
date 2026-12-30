@@ -13,7 +13,7 @@ export async function getStaticPaths() {
 const { region } = Astro.props;
 const cities = (await getCollection('cities')).filter((c) => c.data.region === region.slug && cityGate(c.data).indexable);
 
-const path = `/regions/${region.slug}`;
+const path = `/regions/${region.slug}/`;
 const jsonLd = [
   breadcrumbSchema([
     { name: 'Accueil', path: '/' },
@@ -41,7 +41,7 @@ const jsonLd = [
       {cities.length > 0 ? (
         <div class="grid grid-3">
           {cities.map((c) => (
-            <a class="card" href={`/villes/${c.id}`}>
+            <a class="card" href={`/villes/${c.id}/`}>
               <span class="kicker">Ville</span>
               <h3>{c.data.name}</h3>
               <p>Fournisseurs, prix et permis à {c.data.name}.</p>

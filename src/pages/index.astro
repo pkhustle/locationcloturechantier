@@ -108,7 +108,7 @@ const features = [
         </form>
         <p class="secure">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>
-          100 % confidentiel · sans engagement · <a href="/politique-de-confidentialite" style="color: inherit; text-decoration: underline;">Loi 25</a>.
+          100 % confidentiel · sans engagement · <a href="/politique-de-confidentialite/" style="color: inherit; text-decoration: underline;">Loi 25</a>.
         </p>
       </aside>
     </div>
@@ -142,7 +142,7 @@ const features = [
       <p>Des chantiers clôturés partout au Québec</p>
       <ul>
         {cities.map((c) => (
-          <li><a href={`/villes/${c.id}`}>{c.data.name}</a></li>
+          <li><a href={`/villes/${c.id}/`}>{c.data.name}</a></li>
         ))}
         <li><span>+ partout au Québec</span></li>
       </ul>
@@ -200,7 +200,7 @@ const features = [
       </div>
       <div class="services-grid">
         {types.map((t) => (
-          <a class="card service-card" href={`/types/${t.id}`}>
+          <a class="card service-card" href={`/types/${t.id}/`}>
             <span class="go">→</span>
             <div class="icon">{typeIcons[t.id] ?? '🚧'}</div>
             <h3>{t.data.name}</h3>
@@ -305,7 +305,7 @@ const features = [
       </div>
       <div class="grid grid-3">
         {cities.map((c) => (
-          <a class="card" href={`/villes/${c.id}`}>
+          <a class="card" href={`/villes/${c.id}/`}>
             <span class="kicker">Ville</span>
             <h3>{c.data.name}</h3>
             <p>Fournisseurs, permis d’occupation et hauteur minimale à {c.data.name}.</p>
@@ -372,7 +372,7 @@ const features = [
       </div>
       <div class="grid grid-2">
         {guides.map((g) => (
-          <a class="card" href={`/guides/${g.id}`}>
+          <a class="card" href={`/guides/${g.id}/`}>
             <span class="kicker">Guide</span>
             <h3>{g.data.h1 ?? g.data.title}</h3>
             <p>{g.data.description}</p>
@@ -404,7 +404,7 @@ const features = [
   <section class="final-cta">
     <div class="container">
       <h2>Besoin d’une clôture de chantier ? Demandez une soumission</h2>
-      <a class="btn" href="/soumission">Demander une soumission →</a>
+      <a class="btn" href="/soumission/">Demander une soumission →</a>
     </div>
   </section>
 </Base>

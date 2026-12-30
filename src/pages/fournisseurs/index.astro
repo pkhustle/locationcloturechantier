@@ -6,7 +6,7 @@ import { breadcrumbSchema, itemListSchema } from '../../lib/schema';
 
 const providers = (await getCollection('providers')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 
-const path = '/fournisseurs';
+const path = '/fournisseurs/';
 const jsonLd = [
   breadcrumbSchema([{ name: 'Accueil', path: '/' }, { name: 'Fournisseurs', path }]),
   itemListSchema({
@@ -33,7 +33,7 @@ const jsonLd = [
     <h1>Fournisseurs de location de clôture de chantier</h1>
     <p class="lede">
       Un répertoire indépendant des entreprises de location de clôture de chantier au Québec.
-      Pour comparer rapidement selon votre secteur, <a href="/soumission">demandez une soumission</a>.
+      Pour comparer rapidement selon votre secteur, <a href="/soumission/">demandez une soumission</a>.
     </p>
 
     <ul class="providers">

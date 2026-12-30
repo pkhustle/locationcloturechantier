@@ -43,7 +43,7 @@ const faqItems = [
   },
 ];
 
-const path = `/villes/${city.slug}`;
+const path = `/villes/${city.slug}/`;
 const jsonLd = gate.indexable
   ? [
       breadcrumbSchema([
@@ -86,7 +86,7 @@ const jsonLd = gate.indexable
     {city.local_context && <p class="lede">{city.local_context}</p>}
 
     <div class="city-actions">
-      <a class="btn" href="/soumission">Demander une soumission à {city.name}</a>
+      <a class="btn" href="/soumission/">Demander une soumission à {city.name}</a>
       <a class="btn btn-outline" href={`tel:${SITE.phone.replace(/[^0-9+]/g, '')}`}>📞 {SITE.phone}</a>
     </div>
 
@@ -140,9 +140,9 @@ const jsonLd = gate.indexable
         </div>
         <p>
           Ces règles municipales s’ajoutent aux exigences provinciales : consultez notre
-          <a href="/guides/normes-cnesst-securite-chantier">guide des normes CNESST</a>, notre
-          <a href="/guides/permis-municipal-cloture-chantier">guide des permis par ville</a> et le
-          <a href="/guides/prix-location-cloture-chantier">guide des prix de location</a>.
+          <a href="/guides/normes-cnesst-securite-chantier/">guide des normes CNESST</a>, notre
+          <a href="/guides/permis-municipal-cloture-chantier/">guide des permis par ville</a> et le
+          <a href="/guides/prix-location-cloture-chantier/">guide des prix de location</a>.
         </p>
       </section>
     )}
@@ -162,7 +162,7 @@ const jsonLd = gate.indexable
             </li>
           ))}
         </ul>
-        <p><a href="/soumission">Demandez une soumission</a> pour comparer ces fournisseurs pour votre chantier.</p>
+        <p><a href="/soumission/">Demandez une soumission</a> pour comparer ces fournisseurs pour votre chantier.</p>
       </section>
     )}
 
@@ -176,11 +176,11 @@ const jsonLd = gate.indexable
     <section>
       <h2>Types de clôture disponibles</h2>
       <div class="section-links">
-        {featuredTypes.map((t) => <a href={`/types/${t.id}`}>{t.data.name}</a>)}
+        {featuredTypes.map((t) => <a href={`/types/${t.id}/`}>{t.data.name}</a>)}
       </div>
       {hasCombo && (
         <p style="margin-top:14px">
-          → <a href={`/villes/${city.slug}/cloture-temporaire`}>Clôture temporaire à {city.name}</a>
+          → <a href={`/villes/${city.slug}/cloture-temporaire/`}>Clôture temporaire à {city.name}</a>
         </p>
       )}
     </section>
@@ -189,7 +189,7 @@ const jsonLd = gate.indexable
       <section>
         <h2>Villes à proximité</h2>
         <div class="section-links">
-          {nearby.map((c) => <a href={`/villes/${c.id}`}>{c.data.name}</a>)}
+          {nearby.map((c) => <a href={`/villes/${c.id}/`}>{c.data.name}</a>)}
         </div>
       </section>
     )}

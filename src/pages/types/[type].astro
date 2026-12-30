@@ -19,7 +19,7 @@ const providers = (await getCollection('providers')).filter((p) => p.data.fence_
 const citySlugs = new Set(providers.flatMap((p) => p.data.cities_served));
 const cities = (await getCollection('cities')).filter((c) => citySlugs.has(c.id) && cityGate(c.data).indexable);
 
-const path = `/types/${type.slug}`;
+const path = `/types/${type.slug}/`;
 
 const typeFaqs: Record<string, { q: string; a: string }[]> = {
   'cloture-temporaire': [
@@ -144,9 +144,9 @@ const jsonLd = [
         Avant d’installer vos panneaux, assurez-vous de respecter les exigences légales applicables à votre chantier :
       </p>
       <div class="section-links">
-        <a href="/guides/prix-location-cloture-chantier">💰 Guide complet des prix de location</a>
-        <a href="/guides/permis-municipal-cloture-chantier">📋 Permis d’occupation du domaine public par ville</a>
-        <a href="/guides/normes-cnesst-securite-chantier">🛡️ Normes de sécurité CNESST</a>
+        <a href="/guides/prix-location-cloture-chantier/">💰 Guide complet des prix de location</a>
+        <a href="/guides/permis-municipal-cloture-chantier/">📋 Permis d’occupation du domaine public par ville</a>
+        <a href="/guides/normes-cnesst-securite-chantier/">🛡️ Normes de sécurité CNESST</a>
       </div>
     </section>
 
@@ -154,7 +154,7 @@ const jsonLd = [
       <section>
         <h2>Disponible dans ces villes</h2>
         <div class="section-links">
-          {cities.map((c) => <a href={`/villes/${c.id}`}>{c.data.name}</a>)}
+          {cities.map((c) => <a href={`/villes/${c.id}/`}>{c.data.name}</a>)}
         </div>
       </section>
     )}

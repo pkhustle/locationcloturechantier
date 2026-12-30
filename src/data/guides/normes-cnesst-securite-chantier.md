@@ -70,6 +70,6 @@ Pour un chantier conforme et sans tracas, respectez les deux niveaux de régleme
 ## Préparez votre chantier en toute conformité
 
 Pour aller plus loin et planifier vos coûts :
-* Consultez notre [guide des permis municipaux par ville](/guides/permis-municipal-cloture-chantier).
-* Découvrez les tarifs réels dans notre [guide des prix de location](/guides/prix-location-cloture-chantier).
-* [Demandez une soumission gratuite](/soumission) pour comparer les loueurs certifiés qui livrent et installent selon les normes CNESST.
+* Consultez notre [guide des permis municipaux par ville](/guides/permis-municipal-cloture-chantier/).
+* Découvrez les tarifs réels dans notre [guide des prix de location](/guides/prix-location-cloture-chantier/).
+* [Demandez une soumission gratuite](/soumission/) pour comparer les loueurs certifiés qui livrent et installent selon les normes CNESST.

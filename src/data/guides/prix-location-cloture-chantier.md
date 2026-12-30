@@ -38,6 +38,6 @@ Vous pouvez partir de ce [modèle de soumission de construction](https://trykozi
 Pour une estimation adaptée à votre chantier, comparez plusieurs fournisseurs locaux — les tarifs varient selon la zone de livraison et la durée.
 
 Consultez également nos ressources d'accompagnement :
-* [Règles de permis municipal par ville](/guides/permis-municipal-cloture-chantier) (occupation du domaine public).
-* [Normes de sécurité CNESST](/guides/normes-cnesst-securite-chantier) (Code de sécurité et avis d'ouverture 10 jours).
-* [Demandez une soumission gratuite](/soumission) pour recevoir des prix réels auprès des loueurs de votre région.
+* [Règles de permis municipal par ville](/guides/permis-municipal-cloture-chantier/) (occupation du domaine public).
+* [Normes de sécurité CNESST](/guides/normes-cnesst-securite-chantier/) (Code de sécurité et avis d'ouverture 10 jours).
+* [Demandez une soumission gratuite](/soumission/) pour recevoir des prix réels auprès des loueurs de votre région.

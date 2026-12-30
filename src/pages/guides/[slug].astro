@@ -22,7 +22,7 @@ const permitCities = isPermitHub
       .sort((a, b) => (b.data.population ?? 0) - (a.data.population ?? 0))
   : [];
 
-const path = `/guides/${guide.id}`;
+const path = `/guides/${guide.id}/`;
 const jsonLd = [
   breadcrumbSchema([
     { name: 'Accueil', path: '/' },
@@ -61,7 +61,7 @@ const jsonLd = [
                 <td>{c.data.name}</td>
                 <td>{c.data.permit?.min_height_m ? `${c.data.permit.min_height_m} m` : '—'}</td>
                 <td>{c.data.permit?.public_domain_permit_required ? 'Permis requis' : 'Selon le cas'}</td>
-                <td><a href={`/villes/${c.id}`}>{c.data.name}</a></td>
+                <td><a href={`/villes/${c.id}/`}>{c.data.name}</a></td>
               </tr>
             ))}
           </tbody>
